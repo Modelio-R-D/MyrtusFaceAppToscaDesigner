@@ -24,9 +24,9 @@
         <FOREIGNID name="ToscaModel" mc="Infrastructure.Stereotype" uid="20565008-115d-4fad-800f-134ab276f611"/>
       </LINK>
       <COMP relation="Product">
-        <COMPID name="ServiceTemplateDiagram" mc="Standard.StaticDiagram" uid="584b89b9-a2bd-4e67-a0fa-183dddecb2ff"/>
-        <COMPID name="ToscaModelDiagram" mc="Standard.StaticDiagram" uid="70f10033-7bec-4aab-8d9c-72ba2f991258"/>
-        <COMPID name="Topology Template Diagram" mc="Standard.StaticDiagram" uid="abceb527-8a53-4560-bf24-de6850d69dad"/>
+        <COMPID name="Face_Application node types" mc="Standard.StaticDiagram" uid="584b89b9-a2bd-4e67-a0fa-183dddecb2ff"/>
+        <COMPID name="FaceApplication service template" mc="Standard.StaticDiagram" uid="70f10033-7bec-4aab-8d9c-72ba2f991258"/>
+        <COMPID name="Face_Application topology" mc="Standard.StaticDiagram" uid="abceb527-8a53-4560-bf24-de6850d69dad"/>
       </COMP>
     </DEPENDENCIES>
   </OBJECT>
