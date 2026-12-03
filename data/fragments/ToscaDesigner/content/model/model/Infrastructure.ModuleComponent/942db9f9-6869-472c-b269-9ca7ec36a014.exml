@@ -6,7 +6,7 @@
       <ATT name="LicenseKey">0</ATT>
       <ATT name="MajVersion">0</ATT>
       <ATT name="MinVersion">6</ATT>
-      <ATT name="MinMinVersion"><![CDATA[0]]></ATT>
+      <ATT name="MinMinVersion"><![CDATA[1]]></ATT>
       <ATT name="MinBinVersionCompatibility"></ATT>
       <ATT name="JavaClassName"><![CDATA[fr.softeam.toscadesigner.impl.ToscaDesignerModule]]></ATT>
       <ATT name="Name"><![CDATA[ToscaDesigner]]></ATT>
@@ -27,7 +27,7 @@
         <COMPID name="PropertiesType" mc="Infrastructure.PropertyType" uid="54a232af-cb92-453f-aab9-6aa67c0212cf"/>
         <COMPID name="SourceElementType" mc="Infrastructure.PropertyType" uid="d01dabe6-4313-46dc-bde2-187cd2db4d4e"/>
         <COMPID name="TargetElementType" mc="Infrastructure.PropertyType" uid="c715be72-156f-4239-b2c8-2f642539a7c6"/>
-        <COMPID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="cc82288c-356b-43ec-879e-0caaab5925bd"/>
+        <COMPID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="33b6a1cc-5f92-4311-ac95-14ec036fb02d"/>
       </COMP>
       <COMP relation="OwnedProfile">
         <COMPID name="Automatic" mc="Infrastructure.Profile" uid="72c19ac1-0189-4db1-a982-dbaa92e1cfd5"/>
@@ -49,7 +49,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="EnumType">
-              <ID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="cc82288c-356b-43ec-879e-0caaab5925bd"/>
+              <ID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="33b6a1cc-5f92-4311-ac95-14ec036fb02d"/>
             </LINK>
           </DEPENDENCIES>
         </OBJECT>
