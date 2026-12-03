@@ -11,7 +11,7 @@
     <DEPENDENCIES>
       <COMP relation="Descriptor">
         <OBJECT>
-          <ID name="" mc="Infrastructure.Note" uid="116f7bb6-e348-4023-9d01-2f406e3c9bcf"/>
+          <ID name="" mc="Infrastructure.Note" uid="21661dc5-da77-40bd-bb8e-e55fc4f31d62"/>
           <ATTRIBUTES>
             <ATT name="Content"><![CDATA[%propertytypeIncludeType.description]]></ATT>
             <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
