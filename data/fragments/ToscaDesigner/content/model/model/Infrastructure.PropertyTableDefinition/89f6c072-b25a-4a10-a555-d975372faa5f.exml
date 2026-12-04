@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="e19accf3-034a-4ac3-81dc-31b08798deb0"/>
+                <ID name="" mc="Infrastructure.Note" uid="bf4028ef-0132-4ab1-ae36-68fd363c04b5"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDocumentationTable.mixed.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="310f534d-400a-456d-a7ed-05cf472dcbe8"/>
+                <ID name="" mc="Infrastructure.Note" uid="9c74dfe2-7ffe-4356-9654-1f7896e5aaa6"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDocumentationTable.any.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="57035aaa-6ea3-4465-b5a9-d25ee5dec957"/>
+                <ID name="" mc="Infrastructure.Note" uid="c546c2df-4ce8-4e31-99e7-757e2c1c1698"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDocumentationTable.lang.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -113,7 +113,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="fead9ebc-d795-49d1-b0e5-2fbc6fe674d2"/>
+                <ID name="" mc="Infrastructure.Note" uid="6119ee98-d396-415b-a2d2-e3deb15666b1"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDocumentationTable.source.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
