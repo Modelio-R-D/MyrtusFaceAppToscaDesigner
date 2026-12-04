@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="d159f2a5-fa6b-4091-8910-957bc6a6415f"/>
+                <ID name="" mc="Infrastructure.Note" uid="c39eb972-d8ec-467d-b2f2-121bf0f309b9"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TImplementationArtifactTable.artifactRef.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="553f6c29-4ff1-4fb8-afa8-54b217aabdfa"/>
+                <ID name="" mc="Infrastructure.Note" uid="8e60914e-156b-4217-af53-9d133140cb31"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TImplementationArtifactTable.artifactType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="6a5512bd-3da7-42df-85ee-d719c135b3d4"/>
+                <ID name="" mc="Infrastructure.Note" uid="61f7b7ed-782e-41e4-a00c-550ed796a5d8"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TImplementationArtifactTable.interfaceName.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -113,7 +113,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="223559d3-ba58-45ae-81cd-a2ec622b7dab"/>
+                <ID name="" mc="Infrastructure.Note" uid="95f9b706-c829-4ca4-a196-b5c2a17318b9"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TImplementationArtifactTable.operationName.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>

@@ -27,7 +27,7 @@
         <COMPID name="PropertiesType" mc="Infrastructure.PropertyType" uid="54a232af-cb92-453f-aab9-6aa67c0212cf"/>
         <COMPID name="SourceElementType" mc="Infrastructure.PropertyType" uid="d01dabe6-4313-46dc-bde2-187cd2db4d4e"/>
         <COMPID name="TargetElementType" mc="Infrastructure.PropertyType" uid="c715be72-156f-4239-b2c8-2f642539a7c6"/>
-        <COMPID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="ad77af0f-bfc9-4387-bbb3-16a97127b150"/>
+        <COMPID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="0968dcf3-e326-4b03-a3fd-0a5edddf02bc"/>
       </COMP>
       <COMP relation="OwnedProfile">
         <COMPID name="Automatic" mc="Infrastructure.Profile" uid="72c19ac1-0189-4db1-a982-dbaa92e1cfd5"/>
@@ -49,7 +49,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="EnumType">
-              <ID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="ad77af0f-bfc9-4387-bbb3-16a97127b150"/>
+              <ID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="0968dcf3-e326-4b03-a3fd-0a5edddf02bc"/>
             </LINK>
           </DEPENDENCIES>
         </OBJECT>
