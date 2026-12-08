@@ -6,7 +6,7 @@
       <ATT name="LicenseKey">0</ATT>
       <ATT name="MajVersion">1</ATT>
       <ATT name="MinVersion">2</ATT>
-      <ATT name="MinMinVersion"><![CDATA[2]]></ATT>
+      <ATT name="MinMinVersion"><![CDATA[3]]></ATT>
       <ATT name="MinBinVersionCompatibility"></ATT>
       <ATT name="JavaClassName"><![CDATA[org.modelio.scriptserver.impl.ScriptServerModule]]></ATT>
       <ATT name="Name"><![CDATA[ScriptServer]]></ATT>
@@ -23,7 +23,7 @@
             <ATT name="IsUserWrite">true</ATT>
             <ATT name="IsApiRead">true</ATT>
             <ATT name="IsApiWrite">true</ATT>
-            <ATT name="DefaultValue"></ATT>
+            <ATT name="DefaultValue"><![CDATA[9999]]></ATT>
             <ATT name="Name"><![CDATA[ServerPort]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
@@ -38,7 +38,7 @@
             <ATT name="IsUserWrite">true</ATT>
             <ATT name="IsApiRead">true</ATT>
             <ATT name="IsApiWrite">true</ATT>
-            <ATT name="DefaultValue"></ATT>
+            <ATT name="DefaultValue"><![CDATA[true]]></ATT>
             <ATT name="Name"><![CDATA[ServerEnabled]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
@@ -53,7 +53,7 @@
             <ATT name="IsUserWrite">true</ATT>
             <ATT name="IsApiRead">true</ATT>
             <ATT name="IsApiWrite">true</ATT>
-            <ATT name="DefaultValue"></ATT>
+            <ATT name="DefaultValue"><![CDATA[127.0.0.1]]></ATT>
             <ATT name="Name"><![CDATA[BindAddress]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
@@ -68,7 +68,7 @@
             <ATT name="IsUserWrite">true</ATT>
             <ATT name="IsApiRead">true</ATT>
             <ATT name="IsApiWrite">true</ATT>
-            <ATT name="DefaultValue"></ATT>
+            <ATT name="DefaultValue"><![CDATA[true]]></ATT>
             <ATT name="Name"><![CDATA[DebugMode]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
