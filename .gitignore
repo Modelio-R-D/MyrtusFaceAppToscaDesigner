@@ -1,0 +1,4 @@
+# Modelio caches and runtime state: Modelio rebuilds them when it opens the project
+.runtime/
+.index/
+data/localmodel/
